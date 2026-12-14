@@ -26,6 +26,6 @@ latest_posts:
 
 I am Junseon, a third-year PhD candidate in the Department of Linguistics at Stanford University.
 
-I am a semantist, with a primary interest in negation.
+My research is broadly concerned with linguistic meaning, and I use both formal and experimental methods to investigate semantic phenomena and their interactions with syntax and pragmatics.
 
 I am currently advised primarly by Cory Shain.
