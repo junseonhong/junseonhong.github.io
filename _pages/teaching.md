@@ -1,15 +1,23 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: Course materials, schedules, and resources for classes taught.
+title: Teaching
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 4
 ---
+<h4 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 1.5rem;">Teaching Assistant</h4>
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+**LINGUIST 145 / PSYCH 140 Psycholinguistics**  
+    Stanford University · Fall 2026
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+**LINGUIST 130A Introduction to Semantics and Pragmatics**  
+    Stanford University · Spring 2026
 
-{% include courses.liquid %}
+**College English 1**  
+    Seoul National University · Spring 2023
+
+**College English 2: Writing**  
+    Seoul National University · Winter 2022
+
+**College English 2: Speaking**  
+   Seoul National University · Winter 2021

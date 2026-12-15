@@ -1,0 +1,17 @@
+{% if entry.category == 'thesis' %}
+  {% capture entrytype %}Master's thesis, {{ entry.school }}{% endcapture %}
+{% endif %}
+
+{% if entry.volume %}
+  {% capture entrytype %}{{ entrytype }}, {{ entry.volume }}{% endcapture %}
+{% endif %}
+
+{% if entry.number %}
+  {% capture entrytype %}{{ entrytype }}({{ entry.number }}){% endcapture %}
+{% endif %}
+
+{% if entry.pages %}
+  {% capture entrytype %}{{ entrytype }}, {{ entry.pages | replace: '--', '–' }}{% endcapture %}
+{% endif %}
+
+{% assign entryyear = '' %}
