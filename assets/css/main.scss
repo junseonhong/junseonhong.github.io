@@ -45,6 +45,17 @@ body, h1, h2, h3, h4, h5, h6 {
   font-size: 2rem;
   font-weight: 600;
 }
+
 footer {
   display: none !important;
+}
+
+:root {
+  --global-theme-color: #326891 !important;
+  --global-hover-color: #326891 !important;
+}
+
+html[data-theme="dark"] {
+  --global-theme-color: #8CB9DD !important;
+  --global-hover-color: #8CB9DD !important;
 }

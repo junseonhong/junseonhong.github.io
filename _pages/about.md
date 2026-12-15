@@ -28,7 +28,7 @@ Hello! I am Junseon, a third-year PhD candidate in the Department of Linguistics
 
 My research is broadly concerned with linguistic meaning. I use both formal and experimental methods to investigate semantic phenomena, with a particular interest in the interfaces of semantics with syntax and pragmatics.
 
-I am currently advised primarily by Cory Shain.
+I am currently advised primarily by [Cory Shain](https://climblab.org/members/cory_shain).
 
 You can contact me at junseonh [at] stanford [dot] edu.
 

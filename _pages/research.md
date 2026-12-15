@@ -34,6 +34,6 @@ In a number of languages, perfective accomplishments can describe events in whic
 
 <hr class="research-divider">
 
-<h4 class="research-title">Scope Interactions between Universal Quantification and Negation</h4>
+<h4 class="research-title">Scope Interactions between <em>Every</em> and Negation</h4>
 
-Sentences involving a universal quantifier and negation appear to exhibit interspeaker variation in their scopal interpretations in Korean. Are there distinct groups of speakers who systematically differ in how they interpret such sentences, or is the variation more gradient? To what extent does contextual information influence their scopal preferences?
+Sentences involving a universal quantifier and negation appear to exhibit interspeaker variation in their scopal interpretations in Korean. Are there distinct groups of speakers who have systematically different grammars, or is the variation more gradient? To what extent does contextual information influence their scopal preferences?
