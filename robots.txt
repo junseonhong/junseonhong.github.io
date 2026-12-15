@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://junseonhong.github.io/sitemap.xml
+Sitemap: www.junseonhong.com/sitemap.xml
