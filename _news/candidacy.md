@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I have advance to candidacy!
+I have advanced to candidacy!

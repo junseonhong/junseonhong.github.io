@@ -44,7 +44,7 @@ nav_order: 3
 
 **The Semantics and Pragmatics of English Rising Declaratives**<br>
 Junseon Hong<br>
-*[2024 LSA Annual Meeting](https://virtual.oxfordabstracts.com/#/event/public/4438/program?session=89348&s=1177)*, New York, USA, January 4-7.<br>
+*[2024 LSA Annual Meeting](https://virtual.oxfordabstracts.com/#/event/public/4438/program?session=89348&s=1177)*, New York City, NY, USA, January 4-7.<br>
 <span class="presentation-links">
   <a href="/assets/pdf/Presentations/Slides/LSA_2024_slides.pdf" class="btn btn-sm z-depth-0">Slides</a>
 </span>
